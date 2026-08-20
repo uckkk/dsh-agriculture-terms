@@ -10,3 +10,9 @@
 ```bash
 dsh plugin add github:uckkk/dsh-agriculture-terms
 ```
+
+## 安装
+
+```bash
+dsh plugin add github:uckkk/dsh-agriculture-terms
+```
