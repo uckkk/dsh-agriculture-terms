@@ -16,3 +16,7 @@ dsh plugin add github:uckkk/dsh-agriculture-terms
 ```bash
 dsh plugin add github:uckkk/dsh-agriculture-terms
 ```
+
+## 使用
+
+安装后在会话中调用该插件注册的工具即可。
